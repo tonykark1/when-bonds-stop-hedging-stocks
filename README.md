@@ -19,7 +19,7 @@ The defensible conclusion is therefore:
 - D4 is cleaner and more stable than the slower D5 band, whose larger raw relationships come with greater instability and slow-regime contamination risk.
 - SPY–Treasury and Nasdaq–Treasury correlations dominate the D4 common dependence factor.
 - The strongest exploratory D4 relationships are directionally consistent with two competing forces: inflation/rate pressure pushing stock–bond correlation upward and risk-off pressure pushing it downward.
-- DCC versus ADCC comparisons do **not** provide strong evidence that an asymmetric correlation term materially improves fit for the four tested systems; AIC and BIC favor the simpler DCC specification in the saved comparison.
+- DCC versus ADCC comparisons do **not** provide strong evidence that an asymmetric correlation term materially improves fit for the four tested systems. AIC and BIC favor the simpler DCC specification in the saved comparison.
 - Haar robustness preserves the sign of the strongest relationships.
 - Broad circular-shift/FDR inference does not validate the exploratory variable screen as a collection of discoveries.
 - The confirmatory D4 models leave most macro coefficients statistically uncertain. Fed-curvature change is the closest thing to a surviving shock-side result, but even that is borderline after multiplicity correction and is not framed causally.
@@ -33,7 +33,7 @@ The analysis distinguishes three evidentiary layers:
 
 1. **Exploration** - broad macro × target × horizon screening used to discover candidate structure.
 2. **Confirmation** - a deliberately narrower D4 falsification pass on a pre-specified equity–Treasury target and small predictor set.
-3. **Prediction** - evaluated separately with time-ordered validation; negative out-of-sample R² means the current evidence does not support a forecasting claim.
+3. **Prediction** - evaluated separately with time-ordered validation. Negative out-of-sample R² means the current evidence does not support a forecasting claim.
 
 ## Repository map
 
