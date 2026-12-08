@@ -4,7 +4,7 @@
 
 The interesting question is not whether dynamic stock–bond correlations can be estimated. It is **when the stock–bond hedge breaks, what changes first, and whether the answer depends on investment horizon**.
 
-This repository turns an exploratory DCC-GARCH / wavelet study into a deliberately conservative research artifact. It separates discovery from confirmation, distinguishes contemporaneous explanation from prediction, and treats macro variables as variables that may **precede, accompany, or help explain** dependence transitions—not as identified causal drivers.
+This repository turns an exploratory DCC-GARCH / wavelet study into a deliberately conservative research artifact. It separates discovery from confirmation, distinguishes contemporaneous explanation from prediction, and treats macro variables as variables that may **precede, accompany, or help explain** dependence transitions - not as identified causal drivers.
 
 ## Headline result
 
@@ -31,17 +31,17 @@ The frozen specification is documented in [`SPECIFICATION.md`](SPECIFICATION.md)
 
 The analysis distinguishes three evidentiary layers:
 
-1. **Exploration** — broad macro × target × horizon screening used to discover candidate structure.
-2. **Confirmation** — a deliberately narrower D4 falsification pass on a pre-specified equity–Treasury target and small predictor set.
-3. **Prediction** — evaluated separately with time-ordered validation; negative out-of-sample R² means the current evidence does not support a forecasting claim.
+1. **Exploration** - broad macro × target × horizon screening used to discover candidate structure.
+2. **Confirmation** - a deliberately narrower D4 falsification pass on a pre-specified equity–Treasury target and small predictor set.
+3. **Prediction** - evaluated separately with time-ordered validation; negative out-of-sample R² means the current evidence does not support a forecasting claim.
 
 ## Repository map
 
-- [`SPECIFICATION.md`](SPECIFICATION.md) — frozen estimand, variables, transforms, horizons, inference rules, and claim discipline.
-- [`research_note/RESEARCH_NOTE.md`](research_note/RESEARCH_NOTE.md) — publication-style research note.
-- [`results/adcc_comparison.csv`](results/adcc_comparison.csv) — saved DCC versus ADCC model comparison.
-- [`results/confirmatory_d4.md`](results/confirmatory_d4.md) — confirmatory D4 results with uncertainty.
-- [`results/exploratory_findings.md`](results/exploratory_findings.md) — archived exploratory findings, clearly labeled as such.
+- [`SPECIFICATION.md`](SPECIFICATION.md) - frozen estimand, variables, transforms, horizons, inference rules, and claim discipline.
+- [`research_note/RESEARCH_NOTE.md`](research_note/RESEARCH_NOTE.md) - publication-style research note.
+- [`results/adcc_comparison.csv`](results/adcc_comparison.csv) - saved DCC versus ADCC model comparison.
+- [`results/confirmatory_d4.md`](results/confirmatory_d4.md) - confirmatory D4 results with uncertainty.
+- [`results/exploratory_findings.md`](results/exploratory_findings.md) - archived exploratory findings, clearly labeled as such.
 
 ## What this repository does *not* claim
 
