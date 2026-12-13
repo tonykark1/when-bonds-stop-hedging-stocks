@@ -6,6 +6,8 @@ The interesting question is not whether dynamic stock–bond correlations can be
 
 This repository turns an exploratory DCC-GARCH / wavelet study into a deliberately conservative research artifact. It separates discovery from confirmation, distinguishes contemporaneous explanation from prediction, and treats macro variables as variables that may **precede, accompany, or help explain** dependence transitions - not as identified causal drivers.
 
+**Reproduction status.** This release contains archived research findings and a tested validation core. The original data-to-estimation pipeline is incomplete. See the [data inventory](DATA_SOURCES.md) and [reconstruction criteria](RECONSTRUCTION_ACCEPTANCE.md). From the repository root, install the R package `testthat` and run `Rscript --vanilla tests/testthat.R` to check the archived tables and numerical utilities.
+
 ## Headline result
 
 The strongest exploratory structure appears around the **D4 wavelet band (roughly 16–32 trading days)**. At that horizon, inflation/rate-pressure variables tend to line up with higher equity–Treasury correlation while risk-off/VIX variables tend to line up with lower correlation. But this is not a forecasting victory: broad multiple-testing correction removes the apparent significance of the exploratory screen, and a dedicated confirmatory D4 pass substantially weakens most individual-driver claims.
